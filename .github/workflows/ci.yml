@@ -37,7 +37,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: bihdina/pipeline-demo:dev
+          tags: bihdina/pipeline-demo:1.0.0
 
 
 
